@@ -384,9 +384,6 @@ domainspyder info example.com
 | `--no-ssl`   | Skip the SSL certificate check, e.g. when port 443 is blocked |
 | `--no-whois` | Skip WHOIS (use RDAP, SSL and DNS only), e.g. when WHOIS is rate-limited |
 
-<details>
-<summary>Example output</summary>
-
 ```console
 $ domainspyder info google.com
 
@@ -458,8 +455,6 @@ $ domainspyder info google.com
     +  SSL certificate is valid
     +  4/4 sources responded successfully
 ```
-
-</details>
 
 ### Reports
 
