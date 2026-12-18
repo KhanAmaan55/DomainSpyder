@@ -28,7 +28,7 @@ LABEL org.opencontainers.image.title="DomainSpyder" \
       org.opencontainers.image.description="Domain intelligence from one CLI: subdomains, DNS, ports, tech detection and WHOIS" \
       org.opencontainers.image.source="https://github.com/KhanAmaan55/DomainSpyder" \
       org.opencontainers.image.url="https://github.com/KhanAmaan55/DomainSpyder" \
-      org.opencontainers.image.licenses="MIT" \
+      org.opencontainers.image.licenses="Apache-2.0" \
       org.opencontainers.image.authors="Amaan Khan"
 
 ENV PATH="/opt/venv/bin:$PATH" \

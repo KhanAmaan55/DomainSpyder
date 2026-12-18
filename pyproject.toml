@@ -7,7 +7,7 @@ name = "domainspyder"
 dynamic = ["version"]
 description = "Domain Intelligence Framework: subdomains, DNS, ports, tech detection and WHOIS from one CLI"
 readme = "README.md"
-license = "MIT"
+license = "Apache-2.0"
 license-files = ["LICENCE"]
 authors = [{ name = "Amaan Khan" }]
 requires-python = ">=3.9"

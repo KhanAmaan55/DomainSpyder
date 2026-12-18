@@ -95,5 +95,5 @@ Pin an exact version for repeatable results. Release notes are in the
 Report bugs and request features on
 [GitHub Issues](https://github.com/KhanAmaan55/DomainSpyder/issues).
 
-Released under the [MIT License](https://github.com/KhanAmaan55/DomainSpyder/blob/main/LICENCE).
+Released under the [Apache License 2.0](https://github.com/KhanAmaan55/DomainSpyder/blob/main/LICENCE).
 Created by [Amaan Khan](https://github.com/KhanAmaan55).

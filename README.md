@@ -11,7 +11,7 @@ scanning, technology detection and WHOIS, with JSON and HTML reports.
 [![Docker Pulls](https://img.shields.io/docker/pulls/khanamaan/domainspyder?logo=docker&logoColor=white)](https://hub.docker.com/r/khanamaan/domainspyder)
 [![CI](https://github.com/KhanAmaan55/DomainSpyder/actions/workflows/ci.yml/badge.svg)](https://github.com/KhanAmaan55/DomainSpyder/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/KhanAmaan55/DomainSpyder/actions/workflows/codeql.yml/badge.svg)](https://github.com/KhanAmaan55/DomainSpyder/actions/workflows/codeql.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/KhanAmaan55/DomainSpyder/blob/main/LICENCE)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://github.com/KhanAmaan55/DomainSpyder/blob/main/LICENCE)
 [![CodeRabbit Pull Request Reviews](https://img.shields.io/coderabbit/prs/github/KhanAmaan55/DomainSpyder?utm_source=oss&utm_medium=github&utm_campaign=KhanAmaan55%2FDomainSpyder&labelColor=171717&color=FF570A&link=https%3A%2F%2Fcoderabbit.ai&label=CodeRabbit+Reviews)](https://coderabbit.ai)
 
 > ⚠️ **Only scan domains and hosts you own or are authorised to test.**
@@ -513,5 +513,5 @@ not in a public issue.
 
 ## License
 
-Released under the [MIT License](https://github.com/KhanAmaan55/DomainSpyder/blob/main/LICENCE).
+Released under the [Apache License 2.0](https://github.com/KhanAmaan55/DomainSpyder/blob/main/LICENCE).
 Created by [Amaan Khan](https://github.com/KhanAmaan55).
