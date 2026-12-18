@@ -69,7 +69,7 @@ the host, target `host.docker.internal` on Docker Desktop, or add
 | Tag      | Points to                                               |
 | -------- | ------------------------------------------------------- |
 | `latest` | The newest release                                      |
-| `X.Y.Z`  | An exact release, e.g. `1.0.1`; never changes           |
+| `X.Y.Z`  | An exact release, e.g. `1.0.2`; never changes           |
 | `X.Y`    | The newest patch release of that minor version, e.g. `1.0` |
 | `X`      | The newest release of that major version, e.g. `1`      |
 

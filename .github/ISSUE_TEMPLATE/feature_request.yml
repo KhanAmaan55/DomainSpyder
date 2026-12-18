@@ -1,0 +1,45 @@
+name: Feature request
+description: Suggest a new feature, data source or improvement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: What are you trying to do that DomainSpyder doesn't support yet?
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: How you'd like it to work. Example commands or output help.
+
+  - type: dropdown
+    id: command
+    attributes:
+      label: Which command does it affect?
+      multiple: true
+      options:
+        - subdomains
+        - dns
+        - ports
+        - tech
+        - info
+        - Reports (--output)
+        - Installation or packaging
+        - Something new
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: Workarounds or other tools you use for this today.
+
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contributing
+      options:
+        - label: I'd like to open a pull request for this.

@@ -4,6 +4,10 @@ Contributions, bug reports and feature requests are welcome. Please open an
 [issue](https://github.com/KhanAmaan55/DomainSpyder/issues) before starting on a
 large change, so the approach can be agreed first.
 
+Everyone taking part is expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+To report a security vulnerability, don't open an issue: follow
+[SECURITY.md](SECURITY.md) instead.
+
 ## Development setup
 
 Requires Python 3.9 or newer.
@@ -112,6 +116,8 @@ domainspyder/
 tests/                       # Pytest suite (one test module per component)
 assets/img/                  # Logo artwork (logo_readme.png is the README banner)
 .github/
+├── ISSUE_TEMPLATE/          # Bug report and feature request forms
+├── PULL_REQUEST_TEMPLATE.md # Pull request checklist
 ├── workflows/
 │   ├── ci.yml               # Lint, type-check and test matrix
 │   ├── codeql.yml           # CodeQL security analysis
@@ -126,6 +132,8 @@ pyproject.toml               # Package metadata, dependencies & tool configurati
 requirements.txt             # Dev shortcut: installs the package editable with dev extras
 CHANGELOG.md                 # Release notes
 CONTRIBUTING.md              # This file
+CODE_OF_CONDUCT.md           # Community standards (Contributor Covenant 2.1)
+SECURITY.md                  # How to report vulnerabilities privately
 CODEOWNERS                   # Default reviewers
 README.md                    # Project overview and usage
 LICENCE                      # License information

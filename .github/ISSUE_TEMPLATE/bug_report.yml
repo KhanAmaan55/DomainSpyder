@@ -1,0 +1,73 @@
+name: Bug report
+description: Something doesn't work as documented
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug.
+
+        **Found a security vulnerability?** Don't open an issue. Report it privately as described in [SECURITY.md](https://github.com/KhanAmaan55/DomainSpyder/blob/main/SECURITY.md).
+
+        Please only include domains you own or are allowed to share, or use `example.com`.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: What went wrong, and what did you expect instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: command
+    attributes:
+      label: Command
+      description: The exact command you ran.
+      placeholder: domainspyder dns example.com
+      render: shell
+    validations:
+      required: true
+
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: |
+        The output or error. If you can, rerun with `--debug` before the command (for example `domainspyder --debug dns example.com`) and paste the log.
+      render: text
+
+  - type: input
+    id: version
+    attributes:
+      label: DomainSpyder version
+      description: Output of `domainspyder --version`.
+      placeholder: "1.0.2"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: install
+    attributes:
+      label: How did you install it?
+      options:
+        - pipx
+        - pip
+        - Homebrew
+        - Docker
+        - From source
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: OS and Python version
+      description: Not needed for Docker.
+      placeholder: macOS 15, Python 3.12
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else?
+      description: Network setup (proxy, VPN, custom DNS), links or anything else that might help.

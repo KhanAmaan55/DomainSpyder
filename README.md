@@ -505,6 +505,12 @@ Bug reports, feature requests and pull requests are welcome. See
 [CONTRIBUTING.md](https://github.com/KhanAmaan55/DomainSpyder/blob/main/CONTRIBUTING.md)
 for development setup, checks, project structure and architecture.
 
+Everyone taking part is expected to follow the
+[Code of Conduct](https://github.com/KhanAmaan55/DomainSpyder/blob/main/CODE_OF_CONDUCT.md).
+Report security vulnerabilities privately as described in
+[SECURITY.md](https://github.com/KhanAmaan55/DomainSpyder/blob/main/SECURITY.md),
+not in a public issue.
+
 ## License
 
 Released under the [MIT License](https://github.com/KhanAmaan55/DomainSpyder/blob/main/LICENCE).
